@@ -416,6 +416,7 @@ export class CopilotConflictsDialog extends React.Component<
       )
       return (
         <CopilotConflictsChanges
+          repository={this.props.repository}
           conflictedFiles={conflictedFiles}
           copilotResolutions={this.props.copilotResolutions}
         />
